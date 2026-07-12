@@ -1,0 +1,171 @@
+DIGEST f5e3295bbcc10437d617c1e02b68db81
+FIndEquiv.ind_equiv
+R131:135 Coq.Arith.Arith <> <> lib
+R153:155 Coq.micromega.Lia <> <> lib
+R173:181 Coq.Logic.Classical <> <> lib
+def 357:359 <> PIM
+R379:382 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R376:378 Coq.Init.Datatypes <> nat ind
+binder 373:373 <> P:1
+R393:393 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R397:405 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R394:394 IndEquiv.ind_equiv <> P:1 var
+R406:406 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R431:439 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 414:414 <> k:2
+R420:423 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R417:417 IndEquiv.ind_equiv <> P:1 var
+R419:419 IndEquiv.ind_equiv <> k:2 var
+R424:424 IndEquiv.ind_equiv <> P:1 var
+R427:427 Coq.Init.Datatypes <> S constr
+R429:429 IndEquiv.ind_equiv <> k:2 var
+binder 447:447 <> n:3
+R450:450 IndEquiv.ind_equiv <> P:1 var
+R452:452 IndEquiv.ind_equiv <> n:3 var
+def 607:609 <> PIF
+R629:632 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R626:628 Coq.Init.Datatypes <> nat ind
+binder 623:623 <> Q:4
+R643:643 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R683:691 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 651:651 <> k:5
+R654:654 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R675:679 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 662:662 <> m:6
+R668:671 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R666:666 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R665:665 IndEquiv.ind_equiv <> m:6 var
+R667:667 IndEquiv.ind_equiv <> k:5 var
+R672:672 IndEquiv.ind_equiv <> Q:4 var
+R674:674 IndEquiv.ind_equiv <> m:6 var
+R680:680 IndEquiv.ind_equiv <> Q:4 var
+R682:682 IndEquiv.ind_equiv <> k:5 var
+binder 699:699 <> n:7
+R702:702 IndEquiv.ind_equiv <> Q:4 var
+R704:704 IndEquiv.ind_equiv <> n:7 var
+def 983:985 <> PBO
+R1004:1007 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1001:1003 Coq.Init.Datatypes <> nat ind
+binder 997:997 <> P:8
+R1016:1016 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1036:1042 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1017:1023 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R1031:1032 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R1028:1030 Coq.Init.Datatypes <> nat ind
+binder 1024:1024 <> n:9
+R1033:1033 IndEquiv.ind_equiv <> P:8 var
+R1035:1035 IndEquiv.ind_equiv <> n:9 var
+R1043:1049 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R1057:1058 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R1054:1056 Coq.Init.Datatypes <> nat ind
+binder 1050:1050 <> m:10
+R1062:1065 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R1059:1059 IndEquiv.ind_equiv <> P:8 var
+R1061:1061 IndEquiv.ind_equiv <> m:10 var
+R1077:1079 Coq.Init.Datatypes <> nat ind
+binder 1073:1073 <> x:11
+R1087:1090 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1083:1085 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R1082:1082 IndEquiv.ind_equiv <> x:11 var
+R1086:1086 IndEquiv.ind_equiv <> m:10 var
+R1091:1092 Coq.Init.Logic <> ::type_scope:'~'_x not
+R1093:1093 IndEquiv.ind_equiv <> P:8 var
+R1095:1095 IndEquiv.ind_equiv <> x:11 var
+prf 1129:1141 <> PIM_equiv_PIF
+R1147:1151 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R1144:1146 IndEquiv.ind_equiv <> PIM def
+R1152:1154 IndEquiv.ind_equiv <> PIF def
+binder 1243:1243 <> n:12
+binder 1253:1253 <> m:13
+R1262:1265 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1257:1260 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R1256:1256 IndEquiv.ind_equiv <> m:13 var
+R1261:1261 IndEquiv.ind_equiv <> n:12 var
+R1268:1268 IndEquiv.ind_equiv <> m:13 var
+binder 1243:1243 <> n:14
+binder 1253:1253 <> m:15
+R1262:1265 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1257:1260 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R1256:1256 IndEquiv.ind_equiv <> m:15 var
+R1261:1261 IndEquiv.ind_equiv <> n:14 var
+R1268:1268 IndEquiv.ind_equiv <> m:15 var
+binder 1295:1295 <> n:16
+binder 1307:1307 <> m:17
+R1316:1319 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1311:1314 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R1310:1310 IndEquiv.ind_equiv <> m:17 var
+R1315:1315 IndEquiv.ind_equiv <> n:16 var
+R1322:1322 IndEquiv.ind_equiv <> m:17 var
+binder 1295:1295 <> n:18
+binder 1307:1307 <> m:19
+R1316:1319 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1311:1314 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R1310:1310 IndEquiv.ind_equiv <> m:19 var
+R1315:1315 IndEquiv.ind_equiv <> n:18 var
+R1322:1322 IndEquiv.ind_equiv <> m:19 var
+R1365:1367 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1365:1367 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1472:1475 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R1467:1470 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R1477:1479 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1480:1480 Coq.Init.Datatypes <> S constr
+R1472:1475 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R1467:1470 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R1477:1479 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1480:1480 Coq.Init.Datatypes <> S constr
+prf 1825:1837 <> PBO_equiv_PIM
+R1843:1847 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R1840:1842 IndEquiv.ind_equiv <> PBO def
+R1848:1850 IndEquiv.ind_equiv <> PIM def
+R1935:1941 Coq.Logic.Classical_Prop <> classic prfax
+R1935:1941 Coq.Logic.Classical_Prop <> classic prfax
+binder 2018:2018 <> x:20
+R2023:2024 Coq.Init.Logic <> ::type_scope:'~'_x not
+R2027:2027 IndEquiv.ind_equiv <> x:20 var
+R2031:2038 Coq.Init.Logic <> ex_intro constr
+binder 2018:2018 <> x:21
+R2023:2024 Coq.Init.Logic <> ::type_scope:'~'_x not
+R2027:2027 IndEquiv.ind_equiv <> x:21 var
+R2031:2038 Coq.Init.Logic <> ex_intro constr
+R2170:2176 Coq.Logic.Classical_Prop <> classic prfax
+R2170:2176 Coq.Logic.Classical_Prop <> classic prfax
+R2367:2371 Coq.Init.Logic <> proj1 thm
+R2373:2385 IndEquiv.ind_equiv <> PIM_equiv_PIF thm
+R2367:2371 Coq.Init.Logic <> proj1 thm
+R2373:2385 IndEquiv.ind_equiv <> PIM_equiv_PIF thm
+R2428:2434 Coq.Logic.Classical_Prop <> classic prfax
+R2437:2443 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R2445:2446 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 2444:2444 <> k:22
+R2452:2455 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R2448:2450 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R2447:2447 IndEquiv.ind_equiv <> k:22 var
+R2458:2458 IndEquiv.ind_equiv <> k:22 var
+R2428:2434 Coq.Logic.Classical_Prop <> classic prfax
+R2437:2443 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R2445:2446 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 2444:2444 <> k:23
+R2452:2455 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R2448:2450 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R2447:2447 IndEquiv.ind_equiv <> k:23 var
+R2458:2458 IndEquiv.ind_equiv <> k:23 var
+prf 2656:2668 <> PBO_equiv_PIF
+R2674:2678 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R2671:2673 IndEquiv.ind_equiv <> PBO def
+R2679:2681 IndEquiv.ind_equiv <> PIF def
+R2727:2731 Coq.Init.Logic <> proj1 thm
+R2748:2752 Coq.Init.Logic <> proj1 thm
+R2754:2766 IndEquiv.ind_equiv <> PBO_equiv_PIM thm
+R2733:2745 IndEquiv.ind_equiv <> PIM_equiv_PIF thm
+R2727:2731 Coq.Init.Logic <> proj1 thm
+R2748:2752 Coq.Init.Logic <> proj1 thm
+R2754:2766 IndEquiv.ind_equiv <> PBO_equiv_PIM thm
+R2733:2745 IndEquiv.ind_equiv <> PIM_equiv_PIF thm
+R2803:2807 Coq.Init.Logic <> proj2 thm
+R2824:2828 Coq.Init.Logic <> proj2 thm
+R2830:2842 IndEquiv.ind_equiv <> PIM_equiv_PIF thm
+R2809:2821 IndEquiv.ind_equiv <> PBO_equiv_PIM thm
+R2803:2807 Coq.Init.Logic <> proj2 thm
+R2824:2828 Coq.Init.Logic <> proj2 thm
+R2830:2842 IndEquiv.ind_equiv <> PIM_equiv_PIF thm
+R2809:2821 IndEquiv.ind_equiv <> PBO_equiv_PIM thm
